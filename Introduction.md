@@ -7,7 +7,6 @@ Please stay connected to find out more.
 something about why and when this was created.
 
 ##About me 
-__ __
 Hello friends,
 yash sonekar is here, Explaining how to make new wiki page for a Github Repository.
 
